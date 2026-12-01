@@ -1,4 +1,13 @@
 package com.pluralsight;
 
-public class RegularTopping {
+public class RegularTopping extends Topping {
+
+    public RegularTopping(String name) {
+        super(name);
+    }
+
+    @Override
+    public BigDecimal getPrice(String size) {
+        return BigDecimal.ZERO;
+    }
 }
