@@ -1,5 +1,6 @@
-public class Order {
+package com.pluralsight;
 
+public class Order {
     private List<OrderItem> items;
 
     public Order() {
