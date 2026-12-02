@@ -32,11 +32,7 @@ public class ConsoleUI {
             }
         }
     }
-    public void showOrderScreen(Order order) {
-        System.out.println("\n===== ORDER MENU =====");
-        System.out.println("Order Screen Coming Soon");
-    }
-}
+
     public void showOrderScreen(Order order) {
         boolean ordering = true;
         while (ordering) {
