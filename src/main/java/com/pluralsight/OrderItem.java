@@ -2,9 +2,9 @@ package com.pluralsight;
 
 import java.math.BigDecimal;
 
-public abstract OrderItem {
+public abstract class OrderItem {
 
-    public abstract BigDecimal getPrice ();
+    public abstract BigDecimal getPrice();
 
-    public abstract String getDescription ();
+    public abstract String getDescription();
 }
