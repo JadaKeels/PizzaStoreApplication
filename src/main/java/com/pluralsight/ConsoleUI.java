@@ -161,10 +161,34 @@ public class ConsoleUI {
     }
 
     public void checkout(Order order) {
-        System.out.println("Checkout coming in Step 24.");
-    }
 
-    public void cancelOrder() {
-        order.removeAll();
-        System.out.println("Order cancelled.");
+        if (order.isEmpty()) {
+
+            System.out.println("Cannot checkout. Order is empty.");
+
+            return;
+        }
+
+        System.out.println("\n===== CHECKOUT =====");
+
+        System.out.println(order.getReceiptDetails());
+
+        System.out.println("Order Total: $" + order.getTotal());
+
+        System.out.print("\nConfirm order? (yes/no): ");
+
+        String confirmation = scanner.nextLine();
+
+        if (confirmation.equalsIgnoreCase("yes")) {
+
+            ReceiptWriter writer = new ReceiptWriter();
+
+            writer.saveReceipt(order);
+
+            System.out.println("Order completed successfully!");
+
+        } else {
+
+            System.out.println("Checkout unsuccessful order cancelled.");
+        }
     }
