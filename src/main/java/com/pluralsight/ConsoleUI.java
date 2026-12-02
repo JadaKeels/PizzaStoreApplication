@@ -155,7 +155,9 @@ public class ConsoleUI {
     }
 
     public void addGarlicKnots() {
-        System.out.println("Garlic knots ordering coming in Step 23.");
+        GarlicKnots garlicKnots = new GarlicKnots();
+        order.addItem(garlicKnots);
+        System.out.println("Garlic Knots added to order!");
     }
 
     public void checkout(Order order) {
@@ -166,4 +168,3 @@ public class ConsoleUI {
         order.removeAll();
         System.out.println("Order cancelled.");
     }
-}
