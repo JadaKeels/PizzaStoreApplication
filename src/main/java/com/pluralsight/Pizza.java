@@ -26,7 +26,7 @@ public class Pizza {
 
         BigDecimal total;
 
-        switch(size.toLowerCase()) {
+        switch (size.toLowerCase()) {
             case "small":
 
                 total = new BigDecimal("8.00");
@@ -40,11 +40,11 @@ public class Pizza {
                 total = new BigDecimal("12.00");
         }
 
-        if(stuffedCrust) {
+        if (stuffedCrust) {
             total = total.add(new BigDecimal("2.00"));
         }
 
-        for(Topping topping : toppings) {
+        for (Topping topping : toppings) {
             total = total.add(topping.getPrice(size));
         }
 
@@ -52,27 +52,11 @@ public class Pizza {
     }
 
     @Override
-
     public String getDescription() {
 
         StringBuilder description = new StringBuilder();
-        description.append("Pizza Size: ")
-                .append(size)
-                .append("\n");
-
-        description.append("Crust: ")
-                .append(crust)
-                .append("\n");
-
-        description.append("Stuffed Crust: ")
-                .append(stuffedCrust ? "Yes" : "No")
-                .append("\n");
-
-        description.append("Toppings:\n");
 
         for (Topping topping : toppings) {
-        }
-
             description.append("- ")
                     .append(topping.getDescription())
                     .append("\n");
@@ -80,3 +64,4 @@ public class Pizza {
 
         return description.toString();
     }
+}

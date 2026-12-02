@@ -36,5 +36,4 @@ public class Cheese extends PremiumTopping {
             return price;
         }
     }
-
 }
