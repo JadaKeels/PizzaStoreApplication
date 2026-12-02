@@ -13,7 +13,7 @@ public class ConsoleUI {
     public void showHomeScreen() {
         boolean running = true;
         while (running) {
-            System.out.println("\n===== PIZZAPLANET=====");
+            System.out.println("\n===== PIZZAPLANET =====");
             System.out.println("1) New Order");
             System.out.println("0) Exit");
             System.out.print("Choose an option: ");
@@ -24,15 +24,19 @@ public class ConsoleUI {
                     showOrderScreen(order);
                     break;
                 case "0":
-                    running = false;
                     System.out.println("Thank you for visiting PIZZAPLANET!");
+                    running = false;
                     break;
                 default:
-                    System.out.println("Invalid selection.");
+                    System.out.println("Invalid selection. Please try again.");
             }
         }
     }
-
+    public void showOrderScreen(Order order) {
+        System.out.println("\n===== ORDER MENU =====");
+        System.out.println("Order Screen Coming Soon");
+    }
+}
     public void showOrderScreen(Order order) {
         boolean ordering = true;
         while (ordering) {
@@ -173,3 +177,4 @@ public class ConsoleUI {
         return scanner.nextLine().trim();
     }
 }
+
