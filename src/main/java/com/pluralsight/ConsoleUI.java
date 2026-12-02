@@ -5,6 +5,7 @@ import java.util.Scanner;
 public class ConsoleUI {
     private Scanner scanner;
     private Order order;
+
     public ConsoleUI(Order order) {
         this.order = order;
         scanner = new Scanner(System.in);
@@ -192,3 +193,4 @@ public class ConsoleUI {
             System.out.println("Checkout unsuccessful order cancelled.");
         }
     }
+}

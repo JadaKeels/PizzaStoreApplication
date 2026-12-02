@@ -2,9 +2,10 @@ package com.pluralsight;
 
 public class Drink {
 
-private String size;
-private String flavor;
-public Drink(String size, String flavor);
+    private String size;
+    private String flavor;
+
+    public Drink(String size, String flavor);
 
     @Override
     public BigDecimal getPrice() {
@@ -21,3 +22,4 @@ public Drink(String size, String flavor);
                 return new BigDecimal("3.00");
         }
     }
+}
