@@ -1,4 +1,4 @@
-ackage com.pluralsight
+package com.pluralsight
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
