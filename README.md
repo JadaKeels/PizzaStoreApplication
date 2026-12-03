@@ -68,9 +68,11 @@ create, manage, and finalize orders.
 ## Demo
 
 
-![Main menu](C:\Users\jadakeels\Desktop\Pluralsight\capstones\PizzaStoreApplication\Screenshot 2026-12-03 141421.png)
+![Main menu] <img width="1731" height="472" alt="Screenshot 2026-12-03 141421" src="https://github.com/user-attachments/assets/e7ed7d50-3461-4a7b-93f6-0834e19b2339" />
 
-![Order Complete](C:\Users\jadakeels\Desktop\Pluralsight\capstones\PizzaStoreApplication\Screenshot 2026-12-03 141647.png)
+
+![Order Complete] <img width="1053" height="613" alt="Screenshot 2026-12-03 141647" src="https://github.com/user-attachments/assets/5ad256dd-13c3-4df5-981f-e7692c602f90" />
+
 
 
 
