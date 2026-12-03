@@ -1,20 +1,21 @@
 package com.pluralsight;
 
-public class Pizza {
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
+
+public class Pizza extends OrderItem {
 
     private String crust;
     private String size;
     private boolean stuffedCrust;
     private List<Topping> toppings;
 
-    public Pizza(String size,
-                 String crust,
-                 boolean stuffedCrust) {
-
+    public Pizza(String size, String crust, boolean stuffedCrust) {
         this.size = size;
         this.crust = crust;
         this.stuffedCrust = stuffedCrust;
-        toppings = new ArrayList<>();
+        this.toppings = new ArrayList<>();
     }
 
     public void addTopping(Topping topping) {
@@ -28,7 +29,6 @@ public class Pizza {
 
         switch (size.toLowerCase()) {
             case "small":
-
                 total = new BigDecimal("8.00");
                 break;
 
@@ -38,6 +38,7 @@ public class Pizza {
 
             default:
                 total = new BigDecimal("12.00");
+                break;
         }
 
         if (stuffedCrust) {
@@ -56,6 +57,19 @@ public class Pizza {
 
         StringBuilder description = new StringBuilder();
 
+        description.append(size)
+                .append(" Pizza\n");
+
+        description.append("Crust: ")
+                .append(crust)
+                .append("\n");
+
+        if (stuffedCrust) {
+            description.append("Stuffed Crust\n");
+        }
+
+        description.append("Toppings:\n");
+
         for (Topping topping : toppings) {
             description.append("- ")
                     .append(topping.getDescription())
@@ -63,5 +77,21 @@ public class Pizza {
         }
 
         return description.toString();
+    }
+
+    public String getSize() {
+        return size;
+    }
+
+    public String getCrust() {
+        return crust;
+    }
+
+    public boolean isStuffedCrust() {
+        return stuffedCrust;
+    }
+
+    public List<Topping> getToppings() {
+        return toppings;
     }
 }
