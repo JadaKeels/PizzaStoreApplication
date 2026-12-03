@@ -58,8 +58,6 @@ create, manage, and finalize orders.
 4. Open `src/main/java/com/pluralsight/YourMainClassName.java`. <!-- replace YourMainClassName with the class that has main -->
 5. Right-click inside the file and choose Run 'YourMainClassName.main()'.
 
-### Data and configuration
-
 ## Technologies Used
 
 - Java 17
