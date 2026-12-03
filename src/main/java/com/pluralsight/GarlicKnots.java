@@ -1,5 +1,7 @@
 package com.pluralsight;
 
+import java.math.BigDecimal;
+
 public class GarlicKnots extends OrderItem {
 
     @Override
