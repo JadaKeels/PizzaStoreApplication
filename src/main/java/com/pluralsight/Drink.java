@@ -2,7 +2,7 @@ package com.pluralsight;
 
 import java.math.BigDecimal;
 
-public class Drink {
+public class Drink extends OrderItem {
 
     private String size;
     private String flavor;
@@ -12,18 +12,20 @@ public class Drink {
         this.flavor = flavor;
     }
 
+    @Override
     public BigDecimal getPrice() {
-
         switch (size.toLowerCase()) {
-
             case "small":
                 return new BigDecimal("2.00");
-
             case "medium":
                 return new BigDecimal("2.50");
-
             default:
                 return new BigDecimal("3.00");
         }
+    }
+
+    @Override
+    public String getDescription() {
+        return size + " " + flavor + " Drink";
     }
 }
