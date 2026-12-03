@@ -1,10 +1,10 @@
 #PIZZAPLANET
 
-<!-- PIZZAPLANET is a console-based ordering application designed for pizza shop customers.
+- PIZZAPLANET is a console-based ordering application designed for pizza shop customers.
 
 ## Description of the Project
 
-<!--PIZZAPLANET is a console-based pizza ordering application designed for customers of a pizza restaurant. Users can
+- PIZZAPLANET is a console-based pizza ordering application designed for customers of a pizza restaurant. Users can
 build custom pizzas, add drinks and garlic knots, review their orders, and generate a receipt at checkout. The
 application helps streamline the ordering process by accurately calculating prices based on pizza size, crust
 type, and selected toppings. It solves the problem of manually tracking customer orders by providing an organized and
@@ -57,6 +57,8 @@ create, manage, and finalize orders.
 3. Wait for IntelliJ to finish indexing (progress bar at the bottom).
 4. Open `src/main/java/com/pluralsight/YourMainClassName.java`. <!-- replace YourMainClassName with the class that has main -->
 5. Right-click inside the file and choose Run 'YourMainClassName.main()'.
+
+### Data and configuration
 
 ## Technologies Used
 
