@@ -14,8 +14,8 @@ create, manage, and finalize orders.
 
 ## Class Diagram
 
-![Class Diagram](src/main/resources/Pizzapalace.drawio.png
-)
+![Class Diagram] <img width="1662" height="1347" alt="Pizzapalace drawio" src="https://github.com/user-attachments/assets/440b035d-4932-4cbe-9408-3d8a5d942def" />
+
 
 
 ## Features
